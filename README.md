@@ -1,27 +1,29 @@
-# Santiago Hernandez – Developer Portfolio
+# Santiago Hernandez, developer portfolio
 
-Personal portfolio of a full-stack developer based in Medellin, Colombia. It showcases my projects, skills and experience.
+A night map of the Aburrá Valley where each project is a hill. Scrolling moves the camera between them.
 
-**Live site:** https://my-portafolio-santyhdz-full-stack.vercel.app
+Live site: https://my-portafolio-santyhdz-full-stack.vercel.app
 
 ## Tech stack
 
-- Next.js (App Router) and TypeScript
-- Tailwind CSS and shadcn/ui
-- Motion for animations
-- Deployed on Vercel
+- Next.js 16 (App Router), React 19, TypeScript
+- React Three Fiber and Three.js, with custom GLSL for the contour lines, river and city lights
+- GSAP (ScrollTrigger, SplitText) for scroll-driven camera and text, Lenis for smooth scrolling
+- Motion for interface transitions, Tailwind CSS 4
+
+## Where things live
+
+- `lib/content.ts`: all copy in English and Spanish, projects and links
+- `lib/terrain.ts`: the height function and the position of each hill
+- `lib/view.ts`: one camera station per section
+- `components/terrain-scene.tsx`: the 3D scene and shaders
+- `components/site.tsx`: page sections and scroll animation
+
+The relief is an interpretation of the valley, not survey data. Visitors who prefer reduced motion get a still scene, and the page works without WebGL.
 
 ## Run locally
 
 ```bash
-git clone https://github.com/SantyHdz/my-portafolio.git
-cd my-portafolio
 npm install
 npm run dev
 ```
-
-Open http://localhost:3000.
-
-## Contact
-
-[GitHub](https://github.com/SantyHdz) · [LinkedIn](https://www.linkedin.com/in/santyhdz-fullstack/)
